@@ -1,0 +1,7 @@
+{
+  "name": "Plugins oficiales de TvOSplayer",
+  "plugins": [
+    { "name": "Cine libre (Internet Archive)", "description": "Clásicos de dominio público", "repo": "Oskr9203/miplayer-tv-releases/plugins/cine-libre" },
+    { "name": "Películas abiertas de Blender", "description": "Cortos animados Creative Commons (ejemplo)", "repo": "Oskr9203/miplayer-tv-releases/plugins/peliculas-abiertas" }
+  ]
+}
